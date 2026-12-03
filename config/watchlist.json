@@ -1,0 +1,5 @@
+{
+  "intervalSeconds": 300,
+  "priceMovePct": 10,
+  "tokens": ["BONK", "JUP", "WIF"]
+}

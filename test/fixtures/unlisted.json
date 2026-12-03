@@ -1,0 +1,494 @@
+{
+ "https://api.coingecko.com/api/v3/coins/solana/contract/5yGrE5r6L5Kvkb6E1PixbSrnpKVnAAW8Y1UPC7xbLix?localization=false&tickers=false&community_data=false&developer_data=false&sparkline=false": {
+  "status": 404,
+  "body": {
+   "error": "coin not found"
+  }
+ },
+ "https://api.geckoterminal.com/api/v2/networks/solana/tokens/5yGrE5r6L5Kvkb6E1PixbSrnpKVnAAW8Y1UPC7xbLix": {
+  "status": 200,
+  "body": {
+   "data": {
+    "id": "solana_5yGrE5r6L5Kvkb6E1PixbSrnpKVnAAW8Y1UPC7xbLix",
+    "type": "token",
+    "attributes": {
+     "address": "5yGrE5r6L5Kvkb6E1PixbSrnpKVnAAW8Y1UPC7xbLix",
+     "name": "Cracker it's starting",
+     "symbol": "CIS",
+     "decimals": 6,
+     "image_url": "https://assets.geckoterminal.com/lrbapsfbiqu5ufodag1acleuu30s",
+     "coingecko_coin_id": null,
+     "total_supply": null,
+     "normalized_total_supply": "0.0",
+     "price_usd": "0.000002037972062",
+     "fdv_usd": null,
+     "total_reserve_in_usd": null,
+     "volume_usd": {
+      "h24": null
+     },
+     "market_cap_usd": null,
+     "launchpad_details": {
+      "graduation_percentage": 0,
+      "completed": false,
+      "completed_at": null,
+      "migrated_destination_pool_address": null
+     }
+    },
+    "relationships": {
+     "top_pools": {
+      "data": [
+       {
+        "id": "solana_BZAsZsqyqFin8gERtdhMXmCtCymp95tMvYFAGJgYSA2c",
+        "type": "pool"
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ "https://api.geckoterminal.com/api/v2/networks/solana/tokens/5yGrE5r6L5Kvkb6E1PixbSrnpKVnAAW8Y1UPC7xbLix/pools?page=1": {
+  "status": 200,
+  "body": {
+   "data": [
+    {
+     "id": "solana_BZAsZsqyqFin8gERtdhMXmCtCymp95tMvYFAGJgYSA2c",
+     "type": "pool",
+     "attributes": {
+      "base_token_price_usd": "0.000002037972062",
+      "base_token_price_native_currency": "0.000000029781505643057",
+      "quote_token_price_usd": "68.430793478663899396253742045992441616259003317",
+      "quote_token_price_native_currency": "1.0",
+      "base_token_price_quote_token": "0.00000002978150564",
+      "quote_token_price_base_token": "33577885.9532957",
+      "address": "BZAsZsqyqFin8gERtdhMXmCtCymp95tMvYFAGJgYSA2c",
+      "name": "CIS / SOL",
+      "pool_created_at": "2026-12-03T05:49:00Z",
+      "token_price_usd": "0.000002037972062",
+      "fdv_usd": null,
+      "market_cap_usd": null,
+      "price_change_percentage": {
+       "m5": "6.02",
+       "m15": "6.021",
+       "m30": "6.021",
+       "h1": "6.02",
+       "h6": "6.02",
+       "h24": "6.02"
+      },
+      "transactions": {
+       "m5": {
+        "buys": 3,
+        "sells": 3,
+        "buyers": 3,
+        "sellers": 3,
+        "unique_traders": 3
+       },
+       "m15": {
+        "buys": 3,
+        "sells": 3,
+        "buyers": 3,
+        "sellers": 3,
+        "unique_traders": 3
+       },
+       "m30": {
+        "buys": 3,
+        "sells": 3,
+        "buyers": 3,
+        "sellers": 3,
+        "unique_traders": 3
+       },
+       "h1": {
+        "buys": 3,
+        "sells": 3,
+        "buyers": 3,
+        "sellers": 3,
+        "unique_traders": 3
+       },
+       "h6": {
+        "buys": 3,
+        "sells": 3,
+        "buyers": 3,
+        "sellers": 3,
+        "unique_traders": 3
+       },
+       "h24": {
+        "buys": 3,
+        "sells": 3,
+        "buyers": 3,
+        "sellers": 3,
+        "unique_traders": 3
+       }
+      },
+      "volume_usd": {
+       "m5": "686.6792642836",
+       "m15": "686.6792642836",
+       "m30": "686.6792642836",
+       "h1": "686.6792642836",
+       "h6": "686.6792642836",
+       "h24": "686.6792642836"
+      },
+      "reserve_in_usd": "1616.1739"
+     },
+     "relationships": {
+      "base_token": {
+       "data": {
+        "id": "solana_5yGrE5r6L5Kvkb6E1PixbSrnpKVnAAW8Y1UPC7xbLix",
+        "type": "token"
+       }
+      },
+      "quote_token": {
+       "data": {
+        "id": "solana_So11111111111111111111111111111111111111112",
+        "type": "token"
+       }
+      },
+      "dex": {
+       "data": {
+        "id": "pump-fun",
+        "type": "dex"
+       }
+      }
+     }
+    }
+   ]
+  }
+ },
+ "https://api.geckoterminal.com/api/v2/networks/solana/tokens/5yGrE5r6L5Kvkb6E1PixbSrnpKVnAAW8Y1UPC7xbLix/info": {
+  "status": 200,
+  "body": {
+   "data": {
+    "id": "solana_5yGrE5r6L5Kvkb6E1PixbSrnpKVnAAW8Y1UPC7xbLix",
+    "type": "token",
+    "attributes": {
+     "address": "5yGrE5r6L5Kvkb6E1PixbSrnpKVnAAW8Y1UPC7xbLix",
+     "name": "Cracker it's starting",
+     "symbol": "CIS",
+     "decimals": 6,
+     "image_url": "https://assets.geckoterminal.com/lrbapsfbiqu5ufodag1acleuu30s",
+     "image": {
+      "thumb": "https://assets.geckoterminal.com/bz8gjde11phqm6lt17if1si1abme",
+      "small": "https://assets.geckoterminal.com/j0t0gotes8wnozjkahhoqf3fciaf",
+      "large": "https://assets.geckoterminal.com/lrbapsfbiqu5ufodag1acleuu30s"
+     },
+     "banner_image_url": null,
+     "coingecko_coin_id": null,
+     "websites": [],
+     "discord_url": null,
+     "farcaster_url": null,
+     "zora_url": null,
+     "telegram_handle": null,
+     "twitter_handle": "blixdevs/status/2128365844187263405",
+     "description": "Launched on blixvip.com",
+     "gt_score": 20.77922077922078,
+     "gt_score_details": {
+      "pool": 28.571,
+      "transaction": 0,
+      "creation": 0,
+      "info": 40,
+      "holders": 31.25
+     },
+     "gt_verified": false,
+     "categories": [
+      "Pump Fun"
+     ],
+     "gt_category_ids": [
+      "pump-fun"
+     ],
+     "holders": {
+      "count": null,
+      "distribution_percentage": null,
+      "last_updated": null
+     },
+     "mint_authority": "no",
+     "freeze_authority": "no",
+     "is_honeypot": "unknown",
+     "is_nsfw": false,
+     "developer_address": "4AXtgzPRshMio3eBK34Sb7aEvNJfYKmQtkUx7Sf3ENwh",
+     "developer_holding_percentage": "0.0",
+     "launchpad_details": {
+      "graduation_percentage": 0,
+      "completed": false,
+      "completed_at": null,
+      "migrated_destination_pool_address": null
+     }
+    }
+   }
+  }
+ },
+ "POST https://solana-rpc.publicnode.com f1232dd713a9ed78": {
+  "status": 200,
+  "body": {
+   "jsonrpc": "2.0",
+   "result": {
+    "context": {
+     "apiVersion": "4.4.2",
+     "slot": 476860171
+    },
+    "value": {
+     "data": {
+      "parsed": {
+       "info": {
+        "decimals": 6,
+        "extensions": [
+         {
+          "extension": "metadataPointer",
+          "state": {
+           "authority": null,
+           "metadataAddress": "5yGrE5r6L5Kvkb6E1PixbSrnpKVnAAW8Y1UPC7xbLix"
+          }
+         },
+         {
+          "extension": "tokenMetadata",
+          "state": {
+           "additionalMetadata": [],
+           "mint": "5yGrE5r6L5Kvkb6E1PixbSrnpKVnAAW8Y1UPC7xbLix",
+           "name": "Cracker it's starting",
+           "symbol": "CIS",
+           "updateAuthority": null,
+           "uri": "https://blixvip.com/c/95001e9811bc11ca037ae46d.json"
+          }
+         }
+        ],
+        "freezeAuthority": null,
+        "isInitialized": true,
+        "mintAuthority": null,
+        "supply": "1000000000000000"
+       },
+       "type": "mint"
+      },
+      "program": "spl-token-2022",
+      "space": 393
+     },
+     "executable": false,
+     "lamports": 2646680,
+     "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+     "rentEpoch": 18446744073709552000,
+     "space": 393
+    }
+   },
+   "id": 1
+  }
+ },
+ "POST https://solana-rpc.publicnode.com 17f3853df60360ea": {
+  "status": 429,
+  "body": {
+   "jsonrpc": "2.0",
+   "error": {
+    "code": -32005,
+    "message": "Rate limit exceeded. To obtain higher limits, please request a personal token or a dedicated node: https://www.allnodes.com/publicnode"
+   },
+   "id": 1
+  }
+ },
+ "https://api.coingecko.com/api/v3/search?query=CIS": {
+  "status": 200,
+  "body": {
+   "coins": [
+    {
+     "id": "cisco-systems-ondo-tokenized-stock",
+     "name": "Cisco Systems (Ondo Tokenized Stock)",
+     "api_symbol": "cisco-systems-ondo-tokenized-stock",
+     "symbol": "CSCOON",
+     "market_cap_rank": 1944,
+     "thumb": "https://coin-images.coingecko.com/coins/images/68566/thumb/cscoon_160x160.png",
+     "large": "https://coin-images.coingecko.com/coins/images/68566/large/cscoon_160x160.png"
+    },
+    {
+     "id": "cisco-xstock",
+     "name": "Cisco xStock",
+     "api_symbol": "cisco-xstock",
+     "symbol": "CSCOX",
+     "market_cap_rank": 3265,
+     "thumb": "https://coin-images.coingecko.com/coins/images/55604/thumb/Ticker_CSCO__Company_Name_Cisco_Systems_Inc.__size_200x200_2x.png",
+     "large": "https://coin-images.coingecko.com/coins/images/55604/large/Ticker_CSCO__Company_Name_Cisco_Systems_Inc.__size_200x200_2x.png"
+    },
+    {
+     "id": "stoicism",
+     "name": "Stoicism",
+     "api_symbol": "stoicism",
+     "symbol": "STOIC",
+     "market_cap_rank": 6677,
+     "thumb": "https://coin-images.coingecko.com/coins/images/50710/thumb/round_stoic_coin_-_transparent.png",
+     "large": "https://coin-images.coingecko.com/coins/images/50710/large/round_stoic_coin_-_transparent.png"
+    },
+    {
+     "id": "ociswap",
+     "name": "Ociswap",
+     "api_symbol": "ociswap",
+     "symbol": "OCI",
+     "market_cap_rank": 9592,
+     "thumb": "https://coin-images.coingecko.com/coins/images/27956/thumb/Ociswap-Logo-200x200.png",
+     "large": "https://coin-images.coingecko.com/coins/images/27956/large/Ociswap-Logo-200x200.png"
+    },
+    {
+     "id": "cisco-rstock",
+     "name": "Cisco Systems Tokenized Stock (Reality)",
+     "api_symbol": "cisco-rstock",
+     "symbol": "RCSCO",
+     "market_cap_rank": 10351,
+     "thumb": "https://coin-images.coingecko.com/coins/images/102177125/thumb/1244d8c86e1cae68698d39cdf8f7dc35.png",
+     "large": "https://coin-images.coingecko.com/coins/images/102177125/large/1244d8c86e1cae68698d39cdf8f7dc35.png"
+    },
+    {
+     "id": "cisco-systems-dinari-tokenized-stock",
+     "name": "Cisco Systems (Dinari Tokenized Stock)",
+     "api_symbol": "cisco-systems-dinari-tokenized-stock",
+     "symbol": "CSCO",
+     "market_cap_rank": 10606,
+     "thumb": "https://coin-images.coingecko.com/coins/images/102174950/thumb/dinari-logo-green-with-margin.png",
+     "large": "https://coin-images.coingecko.com/coins/images/102174950/large/dinari-logo-green-with-margin.png"
+    },
+    {
+     "id": "cisco-systems-inc-robinhood-token",
+     "name": "Cisco Systems, Inc. • Robinhood Token",
+     "api_symbol": "cisco-systems-inc-robinhood-token",
+     "symbol": "CSCO",
+     "market_cap_rank": 11053,
+     "thumb": "https://coin-images.coingecko.com/coins/images/102175438/thumb/CSCO.png",
+     "large": "https://coin-images.coingecko.com/coins/images/102175438/large/CSCO.png"
+    },
+    {
+     "id": "vishay-precision-group-ondo-tokenized",
+     "name": "Vishay Precision Group (Ondo Tokenized)",
+     "api_symbol": "vishay-precision-group-ondo-tokenized",
+     "symbol": "VPGON",
+     "market_cap_rank": 14412,
+     "thumb": "https://coin-images.coingecko.com/coins/images/102173802/thumb/vpgon_160x160.png",
+     "large": "https://coin-images.coingecko.com/coins/images/102173802/large/vpgon_160x160.png"
+    },
+    {
+     "id": "vishay-precision-group-rstock",
+     "name": "Vishay Precision Group Tokenized Stock (Reality)",
+     "api_symbol": "vishay-precision-group-rstock",
+     "symbol": "RVPG",
+     "market_cap_rank": 14478,
+     "thumb": "https://coin-images.coingecko.com/coins/images/102177326/thumb/0a58afaa477cd29b95951034af0eda7a.png",
+     "large": "https://coin-images.coingecko.com/coins/images/102177326/large/0a58afaa477cd29b95951034af0eda7a.png"
+    },
+    {
+     "id": "cisco-astock",
+     "name": "Cisco aStock",
+     "api_symbol": "cisco-astock",
+     "symbol": "ACSCO",
+     "market_cap_rank": 14745,
+     "thumb": "https://coin-images.coingecko.com/coins/images/102175683/thumb/CSCO.png",
+     "large": "https://coin-images.coingecko.com/coins/images/102175683/large/CSCO.png"
+    },
+    {
+     "id": "wrapped-cisco-xstock",
+     "name": "Wrapped Cisco xStock",
+     "api_symbol": "wrapped-cisco-xstock",
+     "symbol": "WCSCOX",
+     "market_cap_rank": null,
+     "thumb": "https://coin-images.coingecko.com/coins/images/55784/thumb/Ticker_CSCO__Company_Name_Cisco_Systems_Inc.__size_200x200_2x.png",
+     "large": "https://coin-images.coingecko.com/coins/images/55784/large/Ticker_CSCO__Company_Name_Cisco_Systems_Inc.__size_200x200_2x.png"
+    },
+    {
+     "id": "ofcourse-i-still-love-you",
+     "name": "Of Course I Still Love You",
+     "api_symbol": "ofcourse-i-still-love-you",
+     "symbol": "OCISLY",
+     "market_cap_rank": null,
+     "thumb": "https://coin-images.coingecko.com/coins/images/32035/thumb/IMG_20230927_151428_156_%281%29.jpg",
+     "large": "https://coin-images.coingecko.com/coins/images/32035/large/IMG_20230927_151428_156_%281%29.jpg"
+    },
+    {
+     "id": "cisco-stove-tokenized-stock",
+     "name": "Cisco (Stove Tokenized Stock)",
+     "api_symbol": "cisco-stove-tokenized-stock",
+     "symbol": "CSCOS",
+     "market_cap_rank": null,
+     "thumb": "https://coin-images.coingecko.com/coins/images/102179839/thumb/CSCOs.png",
+     "large": "https://coin-images.coingecko.com/coins/images/102179839/large/CSCOs.png"
+    },
+    {
+     "id": "vici-properties-stove-tokenized-stock",
+     "name": "VICI Properties (Stove Tokenized Stock)",
+     "api_symbol": "vici-properties-stove-tokenized-stock",
+     "symbol": "VICIS",
+     "market_cap_rank": null,
+     "thumb": "https://coin-images.coingecko.com/coins/images/102180027/thumb/VICIs.png",
+     "large": "https://coin-images.coingecko.com/coins/images/102180027/large/VICIs.png"
+    },
+    {
+     "id": "super-micro-computer-stove-tokenized-stock",
+     "name": "Super Micro Computer (Stove Tokenized Stock)",
+     "api_symbol": "super-micro-computer-stove-tokenized-stock",
+     "symbol": "SMCIS",
+     "market_cap_rank": null,
+     "thumb": "https://coin-images.coingecko.com/coins/images/102179316/thumb/SMCIs.png",
+     "large": "https://coin-images.coingecko.com/coins/images/102179316/large/SMCIs.png"
+    },
+    {
+     "id": "cisco-systems-inc-coinbase-tokenized-stock",
+     "name": "Cisco Systems, Inc. (Coinbase Tokenized Stock)",
+     "api_symbol": "cisco-systems-inc-coinbase-tokenized-stock",
+     "symbol": "CSCOC",
+     "market_cap_rank": null,
+     "thumb": "https://coin-images.coingecko.com/coins/images/102179993/thumb/CSCOc-icon-200_%281%29.png",
+     "large": "https://coin-images.coingecko.com/coins/images/102179993/large/CSCOc-icon-200_%281%29.png"
+    },
+    {
+     "id": "praxis-precision-medicines-inc-rstock",
+     "name": "Praxis Precision Medicines Tokenized Stock (Reality)",
+     "api_symbol": "praxis-precision-medicines-inc-rstock",
+     "symbol": "RPRAX",
+     "market_cap_rank": null,
+     "thumb": "https://coin-images.coingecko.com/coins/images/102178225/thumb/finnhub_logo20260911-1-6vz68u.png",
+     "large": "https://coin-images.coingecko.com/coins/images/102178225/large/finnhub_logo20260911-1-6vz68u.png"
+    },
+    {
+     "id": "vishay-precision-group-inc-coinbase-tokenized-stock",
+     "name": "Vishay Precision Group, Inc. (Coinbase Tokenized Stock)",
+     "api_symbol": "vishay-precision-group-inc-coinbase-tokenized-stock",
+     "symbol": "VPGC",
+     "market_cap_rank": null,
+     "thumb": "https://coin-images.coingecko.com/coins/images/102180134/thumb/VPGc-icon-200.png",
+     "large": "https://coin-images.coingecko.com/coins/images/102180134/large/VPGc-icon-200.png"
+    }
+   ],
+   "rwas": [
+    {
+     "id": "cisco-systems",
+     "name": "Cisco Systems",
+     "symbol": "CSCO",
+     "asset_type": "stock"
+    },
+    {
+     "id": "vishay-precision-group",
+     "name": "Vishay Precision Group",
+     "symbol": "VPG",
+     "asset_type": "stock"
+    },
+    {
+     "id": "largan-precision",
+     "name": "Largan Precision",
+     "symbol": "3008.TW",
+     "asset_type": "stock"
+    },
+    {
+     "id": "praxis-precision-medicines",
+     "name": "Praxis Precision Medicines",
+     "symbol": "PRAX",
+     "asset_type": "stock"
+    },
+    {
+     "id": "luxshare-precision-industry",
+     "name": "Luxshare Precision Industry",
+     "symbol": "002475.SZ",
+     "asset_type": "stock"
+    },
+    {
+     "id": "suzhou-dongshan-precision-manufacturing",
+     "name": "Suzhou Dongshan Precision Manufacturing",
+     "symbol": "002384.SZ",
+     "asset_type": "stock"
+    }
+   ],
+   "exchanges": [],
+   "icos": [],
+   "categories": [],
+   "nfts": []
+  }
+ }
+}

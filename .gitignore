@@ -1,0 +1,15 @@
+node_modules/
+data/cache/
+data/runs/*
+!data/runs/20261203T060237Z-bonk-DezXAZ/
+!data/runs/20261203T060259Z-usdc-EPjFWd/
+!data/runs/20261203T060327Z-cis-5yGrE5/
+data/watch-state.json
+data/alerts.jsonl
+data/index.json
+.env
+*.local
+screenshots/tmp/
+demo/raw/
+demo/*.webm
+demo/*.mp4

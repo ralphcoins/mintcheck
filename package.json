@@ -1,0 +1,33 @@
+{
+  "name": "mintcheck",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "license": "MIT",
+  "description": "Grounded due diligence for Solana tokens. Every figure in a memo is traced to the Coingecko, GeckoTerminal or Solana RPC response that produced it.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node bin/mintcheck.mjs serve",
+    "serve": "node bin/mintcheck.mjs serve",
+    "check": "node bin/mintcheck.mjs check",
+    "watch": "node bin/mintcheck.mjs watch",
+    "verify": "node bin/mintcheck.mjs verify",
+    "runs": "node bin/mintcheck.mjs runs",
+    "test": "node bin/test.mjs"
+  },
+  "keywords": [
+    "solana",
+    "coingecko",
+    "due-diligence",
+    "grounded",
+    "agent"
+  ],
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  },
+  "bin": {
+    "mintcheck": "bin/mintcheck.mjs"
+  }
+}

@@ -1,0 +1,3380 @@
+{
+  "id": "20261203T060259Z-usdc-EPjFWd",
+  "createdAt": "2026-12-03T06:02:59.073Z",
+  "durationMs": 8789,
+  "identity": {
+    "input": "USDC",
+    "kind": "ticker",
+    "coingeckoId": "usd-coin",
+    "name": "USDC",
+    "symbol": "USDC",
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "listed": true
+  },
+  "verdict": {
+    "score": 92,
+    "bucket": "LOW",
+    "facts": [
+      "verdict.score",
+      "verdict.coverage",
+      "verdict.verified",
+      "verdict.passed",
+      "verdict.failed",
+      "verdict.warned",
+      "verdict.skipped",
+      "verdict.total"
+    ],
+    "failedHigh": 0,
+    "failedWarn": 0,
+    "warned": 4,
+    "passed": 10,
+    "skipped": 2
+  },
+  "facts": [
+    {
+      "id": "f1",
+      "key": "search.hits",
+      "label": "Coingecko search hits",
+      "raw": 25,
+      "display": "25",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0001"
+        ],
+        "path": "coins.length",
+        "formula": "coins.length"
+      },
+      "verified": true
+    },
+    {
+      "id": "f2",
+      "key": "cg.price",
+      "label": "Price",
+      "raw": 0.999311,
+      "display": "$0.999311",
+      "unit": "usd",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0002"
+        ],
+        "path": "market_data.current_price.usd"
+      },
+      "verified": true
+    },
+    {
+      "id": "f3",
+      "key": "cg.change_24h",
+      "label": "Day change",
+      "raw": -0.02918,
+      "display": "-0.03%",
+      "unit": "pct",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0002"
+        ],
+        "path": "market_data.price_change_percentage_24h"
+      },
+      "verified": true
+    },
+    {
+      "id": "f4",
+      "key": "cg.change_7d",
+      "label": "Week change",
+      "raw": -0.01404,
+      "display": "-0.01%",
+      "unit": "pct",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0002"
+        ],
+        "path": "market_data.price_change_percentage_7d"
+      },
+      "verified": true
+    },
+    {
+      "id": "f5",
+      "key": "cg.market_cap",
+      "label": "Market cap",
+      "raw": 68509579062,
+      "display": "$68.51B",
+      "unit": "usd",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0002"
+        ],
+        "path": "market_data.market_cap.usd"
+      },
+      "verified": true
+    },
+    {
+      "id": "f6",
+      "key": "cg.fdv",
+      "label": "Fully diluted value",
+      "raw": 68509398000,
+      "display": "$68.51B",
+      "unit": "usd",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0002"
+        ],
+        "path": "market_data.fully_diluted_valuation.usd"
+      },
+      "verified": true
+    },
+    {
+      "id": "f7",
+      "key": "cg.volume_24h",
+      "label": "Day volume",
+      "raw": 12123552760,
+      "display": "$12.12B",
+      "unit": "usd",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0002"
+        ],
+        "path": "market_data.total_volume.usd"
+      },
+      "verified": true
+    },
+    {
+      "id": "f8",
+      "key": "cg.circulating_supply",
+      "label": "Circulating supply",
+      "raw": 68557123657.20461,
+      "display": "68.56B",
+      "unit": "tokens",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0002"
+        ],
+        "path": "market_data.circulating_supply"
+      },
+      "verified": true
+    },
+    {
+      "id": "f9",
+      "key": "cg.total_supply",
+      "label": "Total supply",
+      "raw": 68556942470.06455,
+      "display": "68.56B",
+      "unit": "tokens",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0002"
+        ],
+        "path": "market_data.total_supply"
+      },
+      "verified": true
+    },
+    {
+      "id": "f10",
+      "key": "cg.ath_change",
+      "label": "Drawdown from all-time high",
+      "raw": -4.23147,
+      "display": "-4.23%",
+      "unit": "pct",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0002"
+        ],
+        "path": "market_data.ath_change_percentage.usd"
+      },
+      "verified": true
+    },
+    {
+      "id": "f11",
+      "key": "cg.last_updated",
+      "label": "Coingecko last updated",
+      "raw": "2026-12-03T06:00:55.000Z",
+      "display": "2026-12-03 06:00:55 UTC",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0002"
+        ],
+        "path": "market_data.last_updated"
+      },
+      "verified": true
+    },
+    {
+      "id": "f12",
+      "key": "gt.name",
+      "label": "Onchain token name",
+      "raw": "USD Coin",
+      "display": "USD Coin",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0003"
+        ],
+        "path": "data.attributes.name"
+      },
+      "verified": true
+    },
+    {
+      "id": "f13",
+      "key": "gt.symbol",
+      "label": "Onchain ticker",
+      "raw": "USDC",
+      "display": "USDC",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0003"
+        ],
+        "path": "data.attributes.symbol"
+      },
+      "verified": true
+    },
+    {
+      "id": "f14",
+      "key": "gt.price",
+      "label": "DEX price",
+      "raw": 1.0007520813,
+      "display": "$1.00",
+      "unit": "usd",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0003"
+        ],
+        "path": "data.attributes.price_usd"
+      },
+      "verified": true
+    },
+    {
+      "id": "f15",
+      "key": "gt.reserve",
+      "label": "Aggregate DEX reserves",
+      "raw": 303924790.67158973,
+      "display": "$303.9M",
+      "unit": "usd",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0003"
+        ],
+        "path": "data.attributes.total_reserve_in_usd"
+      },
+      "verified": true
+    },
+    {
+      "id": "f16",
+      "key": "gt.volume_24h",
+      "label": "DEX day volume",
+      "raw": 509122357.88059,
+      "display": "$509.1M",
+      "unit": "usd",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0003"
+        ],
+        "path": "data.attributes.volume_usd.h24"
+      },
+      "verified": true
+    },
+    {
+      "id": "f17",
+      "key": "gt.market_cap",
+      "label": "Onchain market cap",
+      "raw": 68608684185.2955,
+      "display": "$68.61B",
+      "unit": "usd",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0003"
+        ],
+        "path": "data.attributes.market_cap_usd"
+      },
+      "verified": true
+    },
+    {
+      "id": "f18",
+      "key": "gt.fdv",
+      "label": "Onchain fully diluted value",
+      "raw": 8393475891.95087,
+      "display": "$8.39B",
+      "unit": "usd",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0003"
+        ],
+        "path": "data.attributes.fdv_usd"
+      },
+      "verified": true
+    },
+    {
+      "id": "f19",
+      "key": "gt.solana_supply",
+      "label": "Solana supply reported by GeckoTerminal",
+      "raw": 8387168060.01026,
+      "display": "8.39B",
+      "unit": "tokens",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0003"
+        ],
+        "path": "data.attributes.normalized_total_supply"
+      },
+      "verified": true
+    },
+    {
+      "id": "f20",
+      "key": "gt.pool_count",
+      "label": "Pools indexed",
+      "raw": 20,
+      "display": "20",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0004"
+        ],
+        "path": "data.length",
+        "formula": "number of pools returned"
+      },
+      "verified": true
+    },
+    {
+      "id": "f21",
+      "key": "gt.pools_excluded",
+      "label": "Pools excluded as implausible",
+      "raw": 19,
+      "display": "19",
+      "provider": "derived",
+      "source": {
+        "requests": [
+          "req_0004"
+        ],
+        "path": "data[].attributes.reserve_in_usd",
+        "formula": "pools whose reported reserves exceed twice the token's aggregate liquidity"
+      },
+      "verified": true
+    },
+    {
+      "id": "f22",
+      "key": "gt.top_pool_reserve",
+      "label": "Deepest pool reserves",
+      "raw": 17968865.4778,
+      "display": "$17.97M",
+      "unit": "usd",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0004"
+        ],
+        "path": "data[2].attributes.reserve_in_usd"
+      },
+      "verified": true
+    },
+    {
+      "id": "f23",
+      "key": "gt.top_dex",
+      "label": "Deepest pool venue",
+      "raw": "orca",
+      "display": "orca",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0004"
+        ],
+        "path": "data[2].relationships.dex.data.id"
+      },
+      "verified": true
+    },
+    {
+      "id": "f24",
+      "key": "gt.holders",
+      "label": "Holders indexed",
+      "raw": 9631484,
+      "display": "9.63M",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0005"
+        ],
+        "path": "data.attributes.holders.count"
+      },
+      "verified": true
+    },
+    {
+      "id": "f25",
+      "key": "gt.top10_share",
+      "label": "Top-ten holders' share of supply",
+      "raw": 37.8745,
+      "display": "37.87%",
+      "unit": "pct",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0005"
+        ],
+        "path": "data.attributes.holders.distribution_percentage.top_10"
+      },
+      "verified": true
+    },
+    {
+      "id": "f26",
+      "key": "gt.holders_updated",
+      "label": "Holder data last updated",
+      "raw": "2026-12-03T05:59:39Z",
+      "display": "2026-12-03 05:59:39 UTC",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0005"
+        ],
+        "path": "data.attributes.holders.last_updated"
+      },
+      "verified": true
+    },
+    {
+      "id": "f27",
+      "key": "gt.score",
+      "label": "GeckoTerminal token score",
+      "raw": 79.22077922077922,
+      "display": "79.22",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0005"
+        ],
+        "path": "data.attributes.gt_score"
+      },
+      "verified": true
+    },
+    {
+      "id": "f28",
+      "key": "gt.mint_authority_flag",
+      "label": "Mint authority (GeckoTerminal)",
+      "raw": "yes",
+      "display": "yes",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0005"
+        ],
+        "path": "data.attributes.mint_authority"
+      },
+      "verified": true
+    },
+    {
+      "id": "f29",
+      "key": "gt.freeze_authority_flag",
+      "label": "Freeze authority (GeckoTerminal)",
+      "raw": "yes",
+      "display": "yes",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0005"
+        ],
+        "path": "data.attributes.freeze_authority"
+      },
+      "verified": true
+    },
+    {
+      "id": "f30",
+      "key": "gt.honeypot",
+      "label": "Honeypot flag (GeckoTerminal)",
+      "raw": "unknown",
+      "display": "unknown",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0005"
+        ],
+        "path": "data.attributes.is_honeypot"
+      },
+      "verified": true
+    },
+    {
+      "id": "f31",
+      "key": "rpc.program",
+      "label": "Token program",
+      "raw": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "display": "SPL Token",
+      "provider": "solana-rpc",
+      "source": {
+        "requests": [
+          "req_0006"
+        ],
+        "path": "result.value.owner"
+      },
+      "verified": true
+    },
+    {
+      "id": "f32",
+      "key": "rpc.program_id",
+      "label": "Token program id",
+      "raw": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "display": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "provider": "solana-rpc",
+      "source": {
+        "requests": [
+          "req_0006"
+        ],
+        "path": "result.value.owner"
+      },
+      "verified": true
+    },
+    {
+      "id": "f33",
+      "key": "rpc.decimals",
+      "label": "Mint decimals",
+      "raw": 6,
+      "display": "6",
+      "provider": "solana-rpc",
+      "source": {
+        "requests": [
+          "req_0006"
+        ],
+        "path": "result.value.data.parsed.info.decimals"
+      },
+      "verified": true
+    },
+    {
+      "id": "f34",
+      "key": "rpc.mint_authority",
+      "label": "Mint authority",
+      "raw": "BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG",
+      "display": "BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG",
+      "provider": "solana-rpc",
+      "source": {
+        "requests": [
+          "req_0006"
+        ],
+        "path": "result.value.data.parsed.info.mintAuthority"
+      },
+      "verified": true
+    },
+    {
+      "id": "f35",
+      "key": "rpc.freeze_authority",
+      "label": "Freeze authority",
+      "raw": "7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar",
+      "display": "7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar",
+      "provider": "solana-rpc",
+      "source": {
+        "requests": [
+          "req_0006"
+        ],
+        "path": "result.value.data.parsed.info.freezeAuthority"
+      },
+      "verified": true
+    },
+    {
+      "id": "f36",
+      "key": "rpc.supply",
+      "label": "Onchain supply",
+      "raw": 8310267622.411918,
+      "display": "8.31B",
+      "unit": "tokens",
+      "provider": "solana-rpc",
+      "source": {
+        "requests": [
+          "req_0006"
+        ],
+        "path": "result.value.data.parsed.info.supply",
+        "formula": "supply / 10^decimals"
+      },
+      "verified": true
+    },
+    {
+      "id": "f37",
+      "key": "supply.basis",
+      "label": "Supply comparison basis",
+      "raw": "GeckoTerminal's Solana supply",
+      "display": "GeckoTerminal's Solana supply",
+      "provider": "derived",
+      "source": {
+        "requests": [
+          "req_0003"
+        ],
+        "path": "data.attributes.normalized_total_supply",
+        "formula": "the supply figure this run compares the mint against"
+      },
+      "verified": true
+    },
+    {
+      "id": "f38",
+      "key": "rpc.supply_delta",
+      "label": "Onchain against reported supply",
+      "raw": -0.9168820398985528,
+      "display": "0.917%",
+      "unit": "pct",
+      "provider": "derived",
+      "source": {
+        "requests": [
+          "req_0006",
+          "req_0003"
+        ],
+        "formula": "(onchain supply - GeckoTerminal's Solana supply) / GeckoTerminal's Solana supply",
+        "inputs": [
+          "f36",
+          "f19"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "f39",
+      "key": "rpc.extensions",
+      "label": "Token-2022 extensions",
+      "raw": "none",
+      "display": "none",
+      "provider": "solana-rpc",
+      "source": {
+        "requests": [
+          "req_0006"
+        ],
+        "formula": "absent extensions field means the mint has no Token-2022 hooks"
+      },
+      "verified": true
+    },
+    {
+      "id": "f40",
+      "key": "cmp.category",
+      "label": "Category",
+      "raw": "Stablecoins",
+      "display": "Stablecoins",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0002"
+        ],
+        "path": "categories[0]"
+      },
+      "verified": true
+    },
+    {
+      "id": "f41",
+      "key": "cmp.sample",
+      "label": "Category sample (largest by market cap)",
+      "raw": 100,
+      "display": "100",
+      "provider": "derived",
+      "source": {
+        "requests": [
+          "req_0008"
+        ],
+        "path": "length",
+        "formula": "members of the category returned by one markets page, ordered by market cap"
+      },
+      "verified": true
+    },
+    {
+      "id": "f42",
+      "key": "cmp.median_mcap",
+      "label": "Category median market cap",
+      "raw": 71515628,
+      "display": "$71.52M",
+      "unit": "usd",
+      "provider": "derived",
+      "source": {
+        "requests": [
+          "req_0008"
+        ],
+        "path": "market_cap",
+        "formula": "median of category market caps"
+      },
+      "verified": true
+    },
+    {
+      "id": "f43",
+      "key": "cmp.median_change",
+      "label": "Category median day change",
+      "raw": -0.052905,
+      "display": "-0.05%",
+      "unit": "pct",
+      "provider": "derived",
+      "source": {
+        "requests": [
+          "req_0008"
+        ],
+        "path": "price_change_percentage_24h",
+        "formula": "median of category day changes"
+      },
+      "verified": true
+    },
+    {
+      "id": "f44",
+      "key": "cmp.position",
+      "label": "Position in category by market cap",
+      "raw": 2,
+      "display": "2",
+      "provider": "derived",
+      "source": {
+        "requests": [
+          "req_0008"
+        ],
+        "path": "index",
+        "formula": "1-based index of this coin by market cap"
+      },
+      "verified": true
+    },
+    {
+      "id": "f45",
+      "key": "cmp.peer_0_name",
+      "label": "Peer name",
+      "raw": "USDS",
+      "display": "USDS",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0008"
+        ],
+        "path": "[2].name"
+      },
+      "verified": true
+    },
+    {
+      "id": "f46",
+      "key": "cmp.peer_0_mcap",
+      "label": "Peer market cap",
+      "raw": 6989876174,
+      "display": "$6.99B",
+      "unit": "usd",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0008"
+        ],
+        "path": "[2].market_cap"
+      },
+      "verified": true
+    },
+    {
+      "id": "f47",
+      "key": "cmp.peer_0_change",
+      "label": "Peer day change",
+      "raw": 0.01124,
+      "display": "+0.01%",
+      "unit": "pct",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0008"
+        ],
+        "path": "[2].price_change_percentage_24h"
+      },
+      "verified": true
+    },
+    {
+      "id": "f48",
+      "key": "cmp.peer_1_name",
+      "label": "Peer name",
+      "raw": "Ethena USDe",
+      "display": "Ethena USDe",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0008"
+        ],
+        "path": "[3].name"
+      },
+      "verified": true
+    },
+    {
+      "id": "f49",
+      "key": "cmp.peer_1_mcap",
+      "label": "Peer market cap",
+      "raw": 4812119195,
+      "display": "$4.81B",
+      "unit": "usd",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0008"
+        ],
+        "path": "[3].market_cap"
+      },
+      "verified": true
+    },
+    {
+      "id": "f50",
+      "key": "cmp.peer_1_change",
+      "label": "Peer day change",
+      "raw": -0.04971,
+      "display": "-0.05%",
+      "unit": "pct",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0008"
+        ],
+        "path": "[3].price_change_percentage_24h"
+      },
+      "verified": true
+    },
+    {
+      "id": "f51",
+      "key": "cmp.peer_2_name",
+      "label": "Peer name",
+      "raw": "Dai",
+      "display": "Dai",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0008"
+        ],
+        "path": "[4].name"
+      },
+      "verified": true
+    },
+    {
+      "id": "f52",
+      "key": "cmp.peer_2_mcap",
+      "label": "Peer market cap",
+      "raw": 4317572738,
+      "display": "$4.32B",
+      "unit": "usd",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0008"
+        ],
+        "path": "[4].market_cap"
+      },
+      "verified": true
+    },
+    {
+      "id": "f53",
+      "key": "cmp.peer_2_change",
+      "label": "Peer day change",
+      "raw": -0.16073,
+      "display": "-0.16%",
+      "unit": "pct",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0008"
+        ],
+        "path": "[4].price_change_percentage_24h"
+      },
+      "verified": true
+    },
+    {
+      "id": "f54",
+      "key": "identity.symbol_collisions",
+      "label": "Other Coingecko coins with this ticker",
+      "raw": 3,
+      "display": "3",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0001"
+        ],
+        "path": "coins[].symbol",
+        "formula": "coins whose ticker matches, excluding this coin"
+      },
+      "verified": true
+    },
+    {
+      "id": "f55",
+      "key": "identity.symbol_collision_names",
+      "label": "Coins sharing the ticker",
+      "raw": "UpSideDownCat (upsidedowncat-3), Fat Cat Bat Rat Wif Hat (fat-cat-bat-rat-wif-hat), UpSide Down Cat (upside-down-cat)",
+      "display": "UpSideDownCat (upsidedowncat-3), Fat Cat Bat Rat Wif Hat (fat-cat-bat-rat-wif-hat), UpSide Down Cat (upside-down-cat)",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0001"
+        ],
+        "path": "coins[].name"
+      },
+      "verified": true
+    },
+    {
+      "id": "f56",
+      "key": "token.name",
+      "label": "Token name",
+      "raw": "USDC",
+      "display": "USDC",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0002"
+        ],
+        "path": "name"
+      },
+      "verified": true
+    },
+    {
+      "id": "f57",
+      "key": "token.symbol",
+      "label": "Ticker",
+      "raw": "USDC",
+      "display": "USDC",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0002"
+        ],
+        "path": "symbol"
+      },
+      "verified": true
+    },
+    {
+      "id": "f58",
+      "key": "token.mint",
+      "label": "Solana mint",
+      "raw": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "display": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0002"
+        ],
+        "path": "platforms.solana"
+      },
+      "verified": true
+    },
+    {
+      "id": "f59",
+      "key": "token.coingecko_id",
+      "label": "Coingecko id",
+      "raw": "usd-coin",
+      "display": "usd-coin",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0002"
+        ],
+        "path": "id"
+      },
+      "verified": true
+    },
+    {
+      "id": "f60",
+      "key": "token.rank",
+      "label": "Market cap rank",
+      "raw": 5,
+      "display": "5",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0002"
+        ],
+        "path": "market_cap_rank"
+      },
+      "verified": true
+    },
+    {
+      "id": "f61",
+      "key": "token.chains",
+      "label": "Chains",
+      "raw": 36,
+      "display": "36",
+      "provider": "coingecko",
+      "source": {
+        "requests": [
+          "req_0002"
+        ],
+        "path": "platforms",
+        "formula": "number of platform keys"
+      },
+      "verified": true
+    },
+    {
+      "id": "f62",
+      "key": "identity.input",
+      "label": "Input token",
+      "raw": "USDC",
+      "display": "USDC",
+      "provider": "derived",
+      "source": {
+        "requests": [],
+        "formula": "the token identifier given on the command line or in the form"
+      },
+      "verified": true
+    },
+    {
+      "id": "f63",
+      "key": "run.id",
+      "label": "Run id",
+      "raw": "20261203T060259Z-usdc-EPjFWd",
+      "display": "20261203T060259Z-usdc-EPjFWd",
+      "provider": "derived",
+      "source": {
+        "requests": [],
+        "formula": "run identifier generated at start"
+      },
+      "verified": true
+    },
+    {
+      "id": "f64",
+      "key": "pool_0_name",
+      "label": "Pool",
+      "raw": "SOL / USDC",
+      "display": "SOL / USDC",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0004"
+        ],
+        "path": "data[2].attributes.name"
+      },
+      "verified": true
+    },
+    {
+      "id": "f65",
+      "key": "pool_0_dex",
+      "label": "Venue",
+      "raw": "orca",
+      "display": "orca",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0004"
+        ],
+        "path": "data[2].relationships.dex.data.id"
+      },
+      "verified": true
+    },
+    {
+      "id": "f66",
+      "key": "pool_0_reserve",
+      "label": "Pool reserves",
+      "raw": 17968865.4778,
+      "display": "$17.97M",
+      "unit": "usd",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0004"
+        ],
+        "path": "data[2].attributes.reserve_in_usd"
+      },
+      "verified": true
+    },
+    {
+      "id": "f67",
+      "key": "pool_0_volume",
+      "label": "Pool day volume",
+      "raw": 77271902.200423,
+      "display": "$77.27M",
+      "unit": "usd",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0004"
+        ],
+        "path": "data[2].attributes.volume_usd.h24"
+      },
+      "verified": true
+    },
+    {
+      "id": "f68",
+      "key": "pool_0_price",
+      "label": "Pool price",
+      "raw": 0.9975728759678266,
+      "display": "$0.997573",
+      "unit": "usd",
+      "provider": "geckoterminal",
+      "source": {
+        "requests": [
+          "req_0004"
+        ],
+        "path": "data[2].attributes.token_price_usd"
+      },
+      "verified": true
+    },
+    {
+      "id": "f69",
+      "key": "derived.liquidity_ratio",
+      "label": "Reserves as share of market cap",
+      "raw": 0.44362378930476715,
+      "display": "0.44%",
+      "unit": "pct",
+      "provider": "derived",
+      "source": {
+        "requests": [
+          "req_0003",
+          "req_0002"
+        ],
+        "formula": "aggregate DEX reserves / market capitalization",
+        "inputs": [
+          "f15",
+          "f5"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "f70",
+      "key": "derived.price_divergence",
+      "label": "DEX vs market price gap",
+      "raw": 0.14420748895989138,
+      "display": "0.14%",
+      "unit": "pct",
+      "provider": "derived",
+      "source": {
+        "requests": [
+          "req_0003",
+          "req_0002"
+        ],
+        "formula": "absolute difference between the deepest pool price and the Coingecko price, over the Coingecko price",
+        "inputs": [
+          "f14",
+          "f2"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "f71",
+      "key": "derived.turnover",
+      "label": "Day volume as share of market cap",
+      "raw": 17.696142533627874,
+      "display": "17.7%",
+      "unit": "pct",
+      "provider": "derived",
+      "source": {
+        "requests": [
+          "req_0002"
+        ],
+        "formula": "day volume / market capitalization",
+        "inputs": [
+          "f7",
+          "f5"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "f72",
+      "key": "policy.liquidity_floor",
+      "label": "Liquidity floor",
+      "raw": 0.5,
+      "display": "0.5%",
+      "provider": "derived",
+      "source": {
+        "requests": [],
+        "formula": "policy threshold, reserves below this share of market cap fail (src/checks.ts)"
+      },
+      "verified": true
+    },
+    {
+      "id": "f73",
+      "key": "policy.liquidity_warn",
+      "label": "Liquidity warning level",
+      "raw": 2,
+      "display": "2%",
+      "provider": "derived",
+      "source": {
+        "requests": [],
+        "formula": "policy threshold, reserves below this share of market cap warn (src/checks.ts)"
+      },
+      "verified": true
+    },
+    {
+      "id": "f74",
+      "key": "policy.divergence_warn",
+      "label": "Price divergence warning level",
+      "raw": 2,
+      "display": "2%",
+      "provider": "derived",
+      "source": {
+        "requests": [],
+        "formula": "policy threshold, DEX and market price gap that warns (src/checks.ts)"
+      },
+      "verified": true
+    },
+    {
+      "id": "f75",
+      "key": "policy.divergence_fail",
+      "label": "Price divergence fail level",
+      "raw": 5,
+      "display": "5%",
+      "provider": "derived",
+      "source": {
+        "requests": [],
+        "formula": "policy threshold, DEX and market price gap that fails (src/checks.ts)"
+      },
+      "verified": true
+    },
+    {
+      "id": "f76",
+      "key": "policy.turnover_floor",
+      "label": "Turnover floor",
+      "raw": 0.05,
+      "display": "0.05%",
+      "provider": "derived",
+      "source": {
+        "requests": [],
+        "formula": "policy threshold, day volume below this share of market cap warns (src/checks.ts)"
+      },
+      "verified": true
+    },
+    {
+      "id": "f77",
+      "key": "policy.freshness_minutes",
+      "label": "Freshness limit",
+      "raw": 15,
+      "display": "15 min",
+      "provider": "derived",
+      "source": {
+        "requests": [],
+        "formula": "policy threshold, a price older than this warns (src/checks.ts)"
+      },
+      "verified": true
+    },
+    {
+      "id": "f78",
+      "key": "policy.pool_floor",
+      "label": "Pool count floor",
+      "raw": 3,
+      "display": "3",
+      "provider": "derived",
+      "source": {
+        "requests": [],
+        "formula": "policy threshold, fewer indexed pools than this warns (src/checks.ts)"
+      },
+      "verified": true
+    },
+    {
+      "id": "f79",
+      "key": "policy.concentration_warn",
+      "label": "Concentration warning level",
+      "raw": 80,
+      "display": "80%",
+      "provider": "derived",
+      "source": {
+        "requests": [],
+        "formula": "policy threshold, largest-account share above this warns (src/checks.ts)"
+      },
+      "verified": true
+    },
+    {
+      "id": "f80",
+      "key": "policy.supply_tolerance",
+      "label": "Supply tolerance",
+      "raw": 5,
+      "display": "5%",
+      "provider": "derived",
+      "source": {
+        "requests": [],
+        "formula": "policy threshold, onchain and reported supply gap above this fails (src/checks.ts)"
+      },
+      "verified": true
+    },
+    {
+      "id": "f81",
+      "key": "policy.supply_notice",
+      "label": "Supply notice level",
+      "raw": 1,
+      "display": "1%",
+      "provider": "derived",
+      "source": {
+        "requests": [],
+        "formula": "policy threshold, supply gap above this warns (src/checks.ts)"
+      },
+      "verified": true
+    },
+    {
+      "id": "f82",
+      "key": "policy.max_score",
+      "label": "Safety score maximum",
+      "raw": 100,
+      "display": "100",
+      "provider": "derived",
+      "source": {
+        "requests": [],
+        "formula": "policy threshold, the safety score is reported on a scale of this size, higher is safer (src/checks.ts)"
+      },
+      "verified": true
+    },
+    {
+      "id": "f83",
+      "key": "policy.dev_holding_warn",
+      "label": "Developer holding warning level",
+      "raw": 10,
+      "display": "10%",
+      "provider": "derived",
+      "source": {
+        "requests": [],
+        "formula": "policy threshold, developer holdings above this share of supply warn (src/checks.ts)"
+      },
+      "verified": true
+    },
+    {
+      "id": "f84",
+      "key": "policy.dev_holding_fail",
+      "label": "Developer holding fail level",
+      "raw": 25,
+      "display": "25%",
+      "provider": "derived",
+      "source": {
+        "requests": [],
+        "formula": "policy threshold, developer holdings above this share of supply fail (src/checks.ts)"
+      },
+      "verified": true
+    },
+    {
+      "id": "f85",
+      "key": "policy.citation_top",
+      "label": "Citation sample",
+      "raw": 3,
+      "display": "3",
+      "provider": "derived",
+      "source": {
+        "requests": [],
+        "formula": "policy threshold, how many pools and peers are listed in the memo (src/checks.ts)"
+      },
+      "verified": true
+    },
+    {
+      "id": "f86",
+      "key": "verdict.score",
+      "label": "Safety score (higher is safer)",
+      "raw": 92,
+      "display": "92",
+      "provider": "derived",
+      "source": {
+        "requests": [
+          "req_0002",
+          "req_0006",
+          "req_0003",
+          "req_0004",
+          "req_0001",
+          "req_0005"
+        ],
+        "formula": "100 minus 35 per failed high check, 15 per failed advisory check, 5 per failed informational check, 10 per high-severity warning, 8 per advisory warning (raw 92), then capped when coverage is below 85% (88% verified). Failing checks: mint_authority, freeze_authority, liquidity_depth, ticker_collisions",
+        "inputs": [
+          "f59",
+          "f34",
+          "f35",
+          "f31",
+          "f36",
+          "f37",
+          "f38",
+          "f80",
+          "f15",
+          "f69",
+          "f72",
+          "f73",
+          "f71",
+          "f20",
+          "f78",
+          "f14",
+          "f2",
+          "f70",
+          "f74",
+          "f75",
+          "f7",
+          "f76",
+          "f57",
+          "f54",
+          "f55",
+          "f11",
+          "f77",
+          "f25",
+          "f24",
+          "f79",
+          "f26",
+          "f28",
+          "f29",
+          "f30",
+          "f10"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "f87",
+      "key": "verdict.coverage",
+      "label": "Share of checks verified",
+      "raw": 87.5,
+      "display": "87.5%",
+      "unit": "pct",
+      "provider": "derived",
+      "source": {
+        "requests": [
+          "req_0002",
+          "req_0006",
+          "req_0003",
+          "req_0004",
+          "req_0001",
+          "req_0005"
+        ],
+        "formula": "verified checks / all checks; an unverified check is a gap, not a pass",
+        "inputs": [
+          "f59",
+          "f34",
+          "f35",
+          "f31",
+          "f36",
+          "f37",
+          "f38",
+          "f80",
+          "f15",
+          "f69",
+          "f72",
+          "f73",
+          "f71",
+          "f20",
+          "f78",
+          "f14",
+          "f2",
+          "f70",
+          "f74",
+          "f75",
+          "f7",
+          "f76",
+          "f57",
+          "f54",
+          "f55",
+          "f11",
+          "f77",
+          "f25",
+          "f24",
+          "f79",
+          "f26",
+          "f28",
+          "f29",
+          "f30",
+          "f10"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "f88",
+      "key": "verdict.verified",
+      "label": "Checks verified",
+      "raw": 14,
+      "display": "14",
+      "provider": "derived",
+      "source": {
+        "requests": [
+          "req_0002",
+          "req_0006",
+          "req_0003",
+          "req_0004",
+          "req_0001",
+          "req_0005"
+        ],
+        "formula": "checks with status pass, warn or fail",
+        "inputs": [
+          "f59",
+          "f34",
+          "f35",
+          "f31",
+          "f36",
+          "f37",
+          "f38",
+          "f80",
+          "f15",
+          "f69",
+          "f72",
+          "f73",
+          "f71",
+          "f20",
+          "f78",
+          "f14",
+          "f2",
+          "f70",
+          "f74",
+          "f75",
+          "f7",
+          "f76",
+          "f57",
+          "f54",
+          "f55",
+          "f11",
+          "f77",
+          "f25",
+          "f24",
+          "f79",
+          "f26",
+          "f28",
+          "f29",
+          "f30",
+          "f10"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "f89",
+      "key": "verdict.total",
+      "label": "Checks in this run",
+      "raw": 16,
+      "display": "16",
+      "provider": "derived",
+      "source": {
+        "requests": [
+          "req_0002",
+          "req_0006",
+          "req_0003",
+          "req_0004",
+          "req_0001",
+          "req_0005"
+        ],
+        "formula": "number of checks the agent ran",
+        "inputs": [
+          "f59",
+          "f34",
+          "f35",
+          "f31",
+          "f36",
+          "f37",
+          "f38",
+          "f80",
+          "f15",
+          "f69",
+          "f72",
+          "f73",
+          "f71",
+          "f20",
+          "f78",
+          "f14",
+          "f2",
+          "f70",
+          "f74",
+          "f75",
+          "f7",
+          "f76",
+          "f57",
+          "f54",
+          "f55",
+          "f11",
+          "f77",
+          "f25",
+          "f24",
+          "f79",
+          "f26",
+          "f28",
+          "f29",
+          "f30",
+          "f10"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "f90",
+      "key": "verdict.passed",
+      "label": "Checks passed",
+      "raw": 10,
+      "display": "10",
+      "provider": "derived",
+      "source": {
+        "requests": [
+          "req_0002",
+          "req_0006",
+          "req_0003",
+          "req_0004",
+          "req_0001",
+          "req_0005"
+        ],
+        "formula": "number of checks with status pass",
+        "inputs": [
+          "f59",
+          "f34",
+          "f35",
+          "f31",
+          "f36",
+          "f37",
+          "f38",
+          "f80",
+          "f15",
+          "f69",
+          "f72",
+          "f73",
+          "f71",
+          "f20",
+          "f78",
+          "f14",
+          "f2",
+          "f70",
+          "f74",
+          "f75",
+          "f7",
+          "f76",
+          "f57",
+          "f54",
+          "f55",
+          "f11",
+          "f77",
+          "f25",
+          "f24",
+          "f79",
+          "f26",
+          "f28",
+          "f29",
+          "f30",
+          "f10"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "f91",
+      "key": "verdict.failed",
+      "label": "Checks failed",
+      "raw": 0,
+      "display": "0",
+      "provider": "derived",
+      "source": {
+        "requests": [
+          "req_0002",
+          "req_0006",
+          "req_0003",
+          "req_0004",
+          "req_0001",
+          "req_0005"
+        ],
+        "formula": "number of checks with status fail",
+        "inputs": [
+          "f59",
+          "f34",
+          "f35",
+          "f31",
+          "f36",
+          "f37",
+          "f38",
+          "f80",
+          "f15",
+          "f69",
+          "f72",
+          "f73",
+          "f71",
+          "f20",
+          "f78",
+          "f14",
+          "f2",
+          "f70",
+          "f74",
+          "f75",
+          "f7",
+          "f76",
+          "f57",
+          "f54",
+          "f55",
+          "f11",
+          "f77",
+          "f25",
+          "f24",
+          "f79",
+          "f26",
+          "f28",
+          "f29",
+          "f30",
+          "f10"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "f92",
+      "key": "verdict.warned",
+      "label": "Checks warned",
+      "raw": 4,
+      "display": "4",
+      "provider": "derived",
+      "source": {
+        "requests": [
+          "req_0002",
+          "req_0006",
+          "req_0003",
+          "req_0004",
+          "req_0001",
+          "req_0005"
+        ],
+        "formula": "number of checks with status warn",
+        "inputs": [
+          "f59",
+          "f34",
+          "f35",
+          "f31",
+          "f36",
+          "f37",
+          "f38",
+          "f80",
+          "f15",
+          "f69",
+          "f72",
+          "f73",
+          "f71",
+          "f20",
+          "f78",
+          "f14",
+          "f2",
+          "f70",
+          "f74",
+          "f75",
+          "f7",
+          "f76",
+          "f57",
+          "f54",
+          "f55",
+          "f11",
+          "f77",
+          "f25",
+          "f24",
+          "f79",
+          "f26",
+          "f28",
+          "f29",
+          "f30",
+          "f10"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "f93",
+      "key": "verdict.skipped",
+      "label": "Checks unverified",
+      "raw": 2,
+      "display": "2",
+      "provider": "derived",
+      "source": {
+        "requests": [
+          "req_0002",
+          "req_0006",
+          "req_0003",
+          "req_0004",
+          "req_0001",
+          "req_0005"
+        ],
+        "formula": "number of checks with status skipped",
+        "inputs": [
+          "f59",
+          "f34",
+          "f35",
+          "f31",
+          "f36",
+          "f37",
+          "f38",
+          "f80",
+          "f15",
+          "f69",
+          "f72",
+          "f73",
+          "f71",
+          "f20",
+          "f78",
+          "f14",
+          "f2",
+          "f70",
+          "f74",
+          "f75",
+          "f7",
+          "f76",
+          "f57",
+          "f54",
+          "f55",
+          "f11",
+          "f77",
+          "f25",
+          "f24",
+          "f79",
+          "f26",
+          "f28",
+          "f29",
+          "f30",
+          "f10"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "f94",
+      "key": "run.requests",
+      "label": "HTTP requests in this run",
+      "raw": 8,
+      "display": "8",
+      "provider": "derived",
+      "source": {
+        "requests": [],
+        "formula": "count of requests recorded in this run"
+      },
+      "verified": true
+    },
+    {
+      "id": "f95",
+      "key": "run.untraced",
+      "label": "Untraced figures",
+      "raw": 0,
+      "display": "0",
+      "provider": "derived",
+      "source": {
+        "requests": [],
+        "formula": "count of figures the grounding validator could not trace to a fact; a run with any untraced figure is refused, so a published memo always reports zero"
+      },
+      "verified": true
+    }
+  ],
+  "checks": [
+    {
+      "id": "coingecko_listing",
+      "title": "Coingecko spot listing",
+      "severity": "warn",
+      "status": "pass",
+      "finding": [
+        "Coingecko lists this mint as ",
+        {
+          "fact": "f59"
+        },
+        ", so the memo can compare market data against onchain state."
+      ],
+      "facts": [
+        "f59"
+      ],
+      "requests": [
+        "req_0002"
+      ]
+    },
+    {
+      "id": "mint_authority",
+      "title": "Mint authority",
+      "severity": "info",
+      "status": "warn",
+      "finding": [
+        "The mint authority is still ",
+        {
+          "fact": "f34"
+        },
+        ": ",
+        "this is an issuer-controlled stablecoin, where a live mint authority is expected; confirm that the authority is the issuer's."
+      ],
+      "facts": [
+        "f34"
+      ],
+      "requests": [
+        "req_0006"
+      ]
+    },
+    {
+      "id": "freeze_authority",
+      "title": "Freeze authority",
+      "severity": "info",
+      "status": "warn",
+      "finding": [
+        "The freeze authority is still ",
+        {
+          "fact": "f35"
+        },
+        ": ",
+        "this is an issuer-controlled stablecoin, where a freeze authority is normal; confirm that it is the issuer's."
+      ],
+      "facts": [
+        "f35"
+      ],
+      "requests": [
+        "req_0006"
+      ]
+    },
+    {
+      "id": "token_program",
+      "title": "Token program extensions",
+      "severity": "high",
+      "status": "pass",
+      "finding": [
+        "The mint is owned by the ",
+        {
+          "fact": "f31"
+        },
+        " program, which has no extension hooks on transfers."
+      ],
+      "facts": [
+        "f31"
+      ],
+      "requests": [
+        "req_0006"
+      ]
+    },
+    {
+      "id": "supply_reconciliation",
+      "title": "Supply reconciliation",
+      "severity": "high",
+      "status": "pass",
+      "finding": [
+        "Onchain supply is ",
+        {
+          "fact": "f36"
+        },
+        " against ",
+        {
+          "fact": "f37"
+        },
+        ", a gap of ",
+        {
+          "fact": "f38"
+        },
+        " against a tolerance of ",
+        {
+          "fact": "f80"
+        },
+        "."
+      ],
+      "facts": [
+        "f36",
+        "f37",
+        "f38",
+        "f80"
+      ],
+      "requests": [
+        "req_0006",
+        "req_0003"
+      ]
+    },
+    {
+      "id": "liquidity_depth",
+      "title": "DEX liquidity depth",
+      "severity": "warn",
+      "status": "warn",
+      "finding": [
+        "Aggregate Solana pool reserves are ",
+        {
+          "fact": "f15"
+        },
+        ", which is ",
+        {
+          "fact": "f69"
+        },
+        " of market value, against a floor of ",
+        {
+          "fact": "f72"
+        },
+        " and a warning level of ",
+        {
+          "fact": "f73"
+        },
+        ". Pool reserves only: centralised exchange depth is not measured here",
+        ", but day volume of ",
+        {
+          "fact": "f71"
+        },
+        " of market cap shows trading depth elsewhere, so this is a warning rather than a failure."
+      ],
+      "facts": [
+        "f15",
+        "f69",
+        "f72",
+        "f73",
+        "f71"
+      ],
+      "requests": [
+        "req_0003",
+        "req_0002"
+      ]
+    },
+    {
+      "id": "pool_count",
+      "title": "Pool count",
+      "severity": "warn",
+      "status": "pass",
+      "finding": [
+        "Solana pools indexed by GeckoTerminal: ",
+        {
+          "fact": "f20"
+        },
+        ". The floor is ",
+        {
+          "fact": "f78"
+        },
+        "; fewer pools means one venue can dominate price discovery."
+      ],
+      "facts": [
+        "f20",
+        "f78"
+      ],
+      "requests": [
+        "req_0004"
+      ]
+    },
+    {
+      "id": "price_agreement",
+      "title": "Price agreement",
+      "severity": "warn",
+      "status": "pass",
+      "finding": [
+        "The deepest DEX price is ",
+        {
+          "fact": "f14"
+        },
+        " against Coingecko's ",
+        {
+          "fact": "f2"
+        },
+        ", a gap of ",
+        {
+          "fact": "f70"
+        },
+        ". The warning level is ",
+        {
+          "fact": "f74"
+        },
+        " and the fail level is ",
+        {
+          "fact": "f75"
+        },
+        "."
+      ],
+      "facts": [
+        "f14",
+        "f2",
+        "f70",
+        "f74",
+        "f75"
+      ],
+      "requests": [
+        "req_0003",
+        "req_0002"
+      ]
+    },
+    {
+      "id": "turnover",
+      "title": "Trading turnover",
+      "severity": "warn",
+      "status": "pass",
+      "finding": [
+        "Day volume is ",
+        {
+          "fact": "f7"
+        },
+        ", which is ",
+        {
+          "fact": "f71"
+        },
+        " of market cap. Below ",
+        {
+          "fact": "f76"
+        },
+        " a position is hard to exit without moving the price."
+      ],
+      "facts": [
+        "f7",
+        "f71",
+        "f76"
+      ],
+      "requests": [
+        "req_0002"
+      ]
+    },
+    {
+      "id": "ticker_collisions",
+      "title": "Ticker collisions",
+      "severity": "info",
+      "status": "warn",
+      "finding": [
+        "Coins sharing the ",
+        {
+          "fact": "f57"
+        },
+        " ticker in Coingecko: ",
+        {
+          "fact": "f54"
+        },
+        " — ",
+        {
+          "fact": "f55"
+        },
+        ". Always match the mint address, not the ticker."
+      ],
+      "facts": [
+        "f57",
+        "f54",
+        "f55"
+      ],
+      "requests": [
+        "req_0002",
+        "req_0001"
+      ]
+    },
+    {
+      "id": "price_freshness",
+      "title": "Price freshness",
+      "severity": "warn",
+      "status": "pass",
+      "finding": [
+        "Coingecko last updated this market at ",
+        {
+          "fact": "f11"
+        },
+        ". A price older than ",
+        {
+          "fact": "f77"
+        },
+        " is treated as stale."
+      ],
+      "facts": [
+        "f11",
+        "f77"
+      ],
+      "requests": [
+        "req_0002"
+      ]
+    },
+    {
+      "id": "holder_concentration",
+      "title": "Holder concentration",
+      "severity": "warn",
+      "status": "pass",
+      "finding": [
+        "The ten largest holders control ",
+        {
+          "fact": "f25"
+        },
+        " of supply, across ",
+        {
+          "fact": "f24"
+        },
+        " holders indexed by GeckoTerminal (pool vaults included, so a deep pool raises this). Warning level is ",
+        {
+          "fact": "f79"
+        },
+        ".",
+        " Holder data as of ",
+        {
+          "fact": "f26"
+        },
+        "."
+      ],
+      "facts": [
+        "f25",
+        "f24",
+        "f79",
+        "f26"
+      ],
+      "requests": [
+        "req_0005"
+      ]
+    },
+    {
+      "id": "authority_crosscheck",
+      "title": "Authority cross-check",
+      "severity": "warn",
+      "status": "pass",
+      "finding": [
+        "GeckoTerminal and the mint account agree: mint authority ",
+        {
+          "fact": "f28"
+        },
+        ", freeze authority ",
+        {
+          "fact": "f29"
+        },
+        "."
+      ],
+      "facts": [
+        "f28",
+        "f29"
+      ],
+      "requests": [
+        "req_0005"
+      ]
+    },
+    {
+      "id": "honeypot",
+      "title": "Honeypot check",
+      "severity": "high",
+      "status": "skipped",
+      "finding": [
+        "GeckoTerminal has not classified this token for honeypot behaviour (",
+        {
+          "fact": "f30"
+        },
+        "), so this is not verified."
+      ],
+      "facts": [
+        "f30"
+      ],
+      "requests": [
+        "req_0005"
+      ]
+    },
+    {
+      "id": "developer_holding",
+      "title": "Developer holdings",
+      "severity": "warn",
+      "status": "skipped",
+      "finding": [
+        "GeckoTerminal returned no developer-holding figure for this token in this run."
+      ],
+      "facts": [],
+      "requests": []
+    },
+    {
+      "id": "drawdown",
+      "title": "Drawdown from all-time high",
+      "severity": "info",
+      "status": "pass",
+      "finding": [
+        "The price is ",
+        {
+          "fact": "f10"
+        },
+        " from its all-time high. This is context for volatility, not a risk flag on its own."
+      ],
+      "facts": [
+        "f10"
+      ],
+      "requests": [
+        "req_0002"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "verdict",
+      "title": "Verdict",
+      "nodes": [
+        {
+          "t": "p",
+          "segs": [
+            {
+              "fact": "f56"
+            },
+            " (",
+            {
+              "fact": "f57"
+            },
+            ") scores ",
+            {
+              "fact": "f86"
+            },
+            " out of ",
+            {
+              "fact": "f82"
+            },
+            " on MintCheck's safety checklist, where higher is safer: ",
+            "low data risk",
+            "."
+          ]
+        },
+        {
+          "t": "p",
+          "segs": [
+            "Checks run: ",
+            {
+              "fact": "f89"
+            },
+            " · passed ",
+            {
+              "fact": "f90"
+            },
+            " · failed ",
+            {
+              "fact": "f91"
+            },
+            " · warned ",
+            {
+              "fact": "f92"
+            },
+            " · unverified ",
+            {
+              "fact": "f93"
+            },
+            " · coverage ",
+            {
+              "fact": "f87"
+            },
+            "."
+          ]
+        },
+        {
+          "t": "p",
+          "segs": [
+            {
+              "fact": "f88"
+            },
+            " of ",
+            {
+              "fact": "f89"
+            },
+            " checks were verified in this run. An unverified check is a gap, not a pass, and the score is capped when coverage falls below the threshold in the audit: each gap is listed with its reason at the end of the memo."
+          ]
+        },
+        {
+          "t": "p",
+          "segs": [
+            "MintCheck checks the token, not the market's mood: it is a checklist over live data and not investment advice. A clean score means the data raised no flags, not that the token is safe."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "identity",
+      "title": "What this token is",
+      "nodes": [
+        {
+          "t": "kv",
+          "rows": [
+            {
+              "label": "Coingecko id",
+              "segs": [
+                {
+                  "fact": "f59"
+                }
+              ]
+            },
+            {
+              "label": "Solana mint",
+              "segs": [
+                {
+                  "fact": "f58"
+                }
+              ]
+            },
+            {
+              "label": "Coingecko platform keys",
+              "segs": [
+                {
+                  "fact": "f61"
+                }
+              ]
+            },
+            {
+              "label": "Market cap rank",
+              "segs": [
+                {
+                  "fact": "f60"
+                }
+              ]
+            },
+            {
+              "label": "Category",
+              "segs": [
+                {
+                  "fact": "f40"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "segs": [
+            "Resolved from ",
+            {
+              "fact": "f62"
+            },
+            ". The mint address is the identity that matters: tickers are not unique and anyone can create a token with any symbol."
+          ]
+        },
+        {
+          "t": "p",
+          "segs": [
+            "Coins sharing the ",
+            {
+              "fact": "f57"
+            },
+            " ticker in Coingecko: ",
+            {
+              "fact": "f54"
+            },
+            " — ",
+            {
+              "fact": "f55"
+            },
+            ". Always compare the mint before buying anything."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "Market",
+      "nodes": [
+        {
+          "t": "kv",
+          "rows": [
+            {
+              "label": "Price",
+              "segs": [
+                {
+                  "fact": "f2"
+                }
+              ]
+            },
+            {
+              "label": "Day change",
+              "segs": [
+                {
+                  "fact": "f3"
+                }
+              ]
+            },
+            {
+              "label": "Week change",
+              "segs": [
+                {
+                  "fact": "f4"
+                }
+              ]
+            },
+            {
+              "label": "Market cap",
+              "segs": [
+                {
+                  "fact": "f5"
+                }
+              ]
+            },
+            {
+              "label": "Fully diluted value",
+              "segs": [
+                {
+                  "fact": "f6"
+                }
+              ]
+            },
+            {
+              "label": "Day volume",
+              "segs": [
+                {
+                  "fact": "f7"
+                }
+              ]
+            },
+            {
+              "label": "Circulating supply",
+              "segs": [
+                {
+                  "fact": "f8"
+                },
+                " tokens"
+              ]
+            },
+            {
+              "label": "Total supply",
+              "segs": [
+                {
+                  "fact": "f9"
+                },
+                " tokens"
+              ]
+            },
+            {
+              "label": "Drawdown from all-time high",
+              "segs": [
+                {
+                  "fact": "f10"
+                }
+              ]
+            },
+            {
+              "label": "Coingecko last updated",
+              "segs": [
+                {
+                  "fact": "f11"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liquidity",
+      "title": "Solana liquidity",
+      "nodes": [
+        {
+          "t": "p",
+          "segs": [
+            "Solana pools indexed by GeckoTerminal: ",
+            {
+              "fact": "f20"
+            },
+            ". ",
+            "Aggregate liquidity attributed to this token across them is ",
+            {
+              "fact": "f15"
+            },
+            ", which is ",
+            {
+              "fact": "f69"
+            },
+            " of market value",
+            ". ",
+            "DEX volume over the last day was ",
+            {
+              "fact": "f16"
+            },
+            ". ",
+            "The deepest pool price sits ",
+            {
+              "fact": "f70"
+            },
+            " away from Coingecko's market price."
+          ]
+        },
+        {
+          "t": "p",
+          "segs": [
+            "Pools left out of this table: ",
+            {
+              "fact": "f21"
+            },
+            ". Their reported reserves exceed twice this token's aggregate liquidity, which usually means the pool is misreporting its reserves; treat that disagreement as a diligence signal rather than trusting either number."
+          ]
+        },
+        {
+          "t": "table",
+          "head": [
+            "Pool",
+            "Venue",
+            "Pool TVL",
+            "Day volume",
+            "Price"
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "fact": "f64"
+                }
+              ],
+              [
+                {
+                  "fact": "f65"
+                }
+              ],
+              [
+                {
+                  "fact": "f66"
+                }
+              ],
+              [
+                {
+                  "fact": "f67"
+                }
+              ],
+              [
+                {
+                  "fact": "f68"
+                }
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "onchain",
+      "title": "Onchain facts",
+      "nodes": [
+        {
+          "t": "kv",
+          "rows": [
+            {
+              "label": "Token program",
+              "segs": [
+                {
+                  "fact": "f31"
+                }
+              ]
+            },
+            {
+              "label": "Token program id",
+              "segs": [
+                {
+                  "fact": "f32"
+                }
+              ]
+            },
+            {
+              "label": "Mint decimals",
+              "segs": [
+                {
+                  "fact": "f33"
+                }
+              ]
+            },
+            {
+              "label": "Mint authority",
+              "segs": [
+                {
+                  "fact": "f34"
+                }
+              ]
+            },
+            {
+              "label": "Freeze authority",
+              "segs": [
+                {
+                  "fact": "f35"
+                }
+              ]
+            },
+            {
+              "label": "Onchain supply",
+              "segs": [
+                {
+                  "fact": "f36"
+                }
+              ]
+            },
+            {
+              "label": "Supply comparison basis",
+              "segs": [
+                {
+                  "fact": "f37"
+                }
+              ]
+            },
+            {
+              "label": "Onchain against reported supply",
+              "segs": [
+                {
+                  "fact": "f38"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "segs": [
+            "These are read straight from the mint account on Solana mainnet, read-only, through a public RPC endpoint. No wallet, key or transaction is involved."
+          ]
+        },
+        {
+          "t": "h3",
+          "text": "Supply and holders"
+        },
+        {
+          "t": "kv",
+          "rows": [
+            {
+              "label": "Holders indexed",
+              "segs": [
+                {
+                  "fact": "f24"
+                }
+              ]
+            },
+            {
+              "label": "Top-ten holders' share",
+              "segs": [
+                {
+                  "fact": "f25"
+                }
+              ]
+            },
+            {
+              "label": "Holder data as of",
+              "segs": [
+                {
+                  "fact": "f26"
+                }
+              ]
+            },
+            {
+              "label": "GeckoTerminal token score",
+              "segs": [
+                {
+                  "fact": "f27"
+                }
+              ]
+            },
+            {
+              "label": "Honeypot flag",
+              "segs": [
+                {
+                  "fact": "f30"
+                }
+              ]
+            },
+            {
+              "label": "Mint authority (GeckoTerminal)",
+              "segs": [
+                {
+                  "fact": "f28"
+                }
+              ]
+            },
+            {
+              "label": "Freeze authority (GeckoTerminal)",
+              "segs": [
+                {
+                  "fact": "f29"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comparables",
+      "title": "Comparables",
+      "nodes": [
+        {
+          "t": "p",
+          "segs": [
+            "Coingecko files this coin under ",
+            {
+              "fact": "f40"
+            },
+            ". ",
+            "Among the largest ",
+            {
+              "fact": "f41"
+            },
+            " members of that category that have a market cap, ",
+            "the median is worth ",
+            {
+              "fact": "f42"
+            },
+            " ",
+            "and moved ",
+            {
+              "fact": "f43"
+            },
+            " over the last day. ",
+            "This token sits at position ",
+            {
+              "fact": "f44"
+            },
+            " in that group.",
+            " The comparison covers one page of Coingecko's category list, ordered by market cap, not the whole category."
+          ]
+        },
+        {
+          "t": "table",
+          "head": [
+            "Peer",
+            "Market cap",
+            "Day change"
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "fact": "f45"
+                }
+              ],
+              [
+                {
+                  "fact": "f46"
+                }
+              ],
+              [
+                {
+                  "fact": "f47"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "fact": "f48"
+                }
+              ],
+              [
+                {
+                  "fact": "f49"
+                }
+              ],
+              [
+                {
+                  "fact": "f50"
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "fact": "f51"
+                }
+              ],
+              [
+                {
+                  "fact": "f52"
+                }
+              ],
+              [
+                {
+                  "fact": "f53"
+                }
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Checks",
+      "nodes": [
+        {
+          "t": "table",
+          "head": [
+            "Check",
+            "Weight",
+            "Result",
+            "Finding"
+          ],
+          "rows": [
+            [
+              [
+                "Coingecko spot listing"
+              ],
+              [
+                "warn"
+              ],
+              [
+                "pass"
+              ],
+              [
+                "Coingecko lists this mint as ",
+                {
+                  "fact": "f59"
+                },
+                ", so the memo can compare market data against onchain state."
+              ]
+            ],
+            [
+              [
+                "Mint authority"
+              ],
+              [
+                "info"
+              ],
+              [
+                "warn"
+              ],
+              [
+                "The mint authority is still ",
+                {
+                  "fact": "f34"
+                },
+                ": ",
+                "this is an issuer-controlled stablecoin, where a live mint authority is expected; confirm that the authority is the issuer's."
+              ]
+            ],
+            [
+              [
+                "Freeze authority"
+              ],
+              [
+                "info"
+              ],
+              [
+                "warn"
+              ],
+              [
+                "The freeze authority is still ",
+                {
+                  "fact": "f35"
+                },
+                ": ",
+                "this is an issuer-controlled stablecoin, where a freeze authority is normal; confirm that it is the issuer's."
+              ]
+            ],
+            [
+              [
+                "Token program extensions"
+              ],
+              [
+                "high"
+              ],
+              [
+                "pass"
+              ],
+              [
+                "The mint is owned by the ",
+                {
+                  "fact": "f31"
+                },
+                " program, which has no extension hooks on transfers."
+              ]
+            ],
+            [
+              [
+                "Supply reconciliation"
+              ],
+              [
+                "high"
+              ],
+              [
+                "pass"
+              ],
+              [
+                "Onchain supply is ",
+                {
+                  "fact": "f36"
+                },
+                " against ",
+                {
+                  "fact": "f37"
+                },
+                ", a gap of ",
+                {
+                  "fact": "f38"
+                },
+                " against a tolerance of ",
+                {
+                  "fact": "f80"
+                },
+                "."
+              ]
+            ],
+            [
+              [
+                "DEX liquidity depth"
+              ],
+              [
+                "warn"
+              ],
+              [
+                "warn"
+              ],
+              [
+                "Aggregate Solana pool reserves are ",
+                {
+                  "fact": "f15"
+                },
+                ", which is ",
+                {
+                  "fact": "f69"
+                },
+                " of market value, against a floor of ",
+                {
+                  "fact": "f72"
+                },
+                " and a warning level of ",
+                {
+                  "fact": "f73"
+                },
+                ". Pool reserves only: centralised exchange depth is not measured here",
+                ", but day volume of ",
+                {
+                  "fact": "f71"
+                },
+                " of market cap shows trading depth elsewhere, so this is a warning rather than a failure."
+              ]
+            ],
+            [
+              [
+                "Pool count"
+              ],
+              [
+                "warn"
+              ],
+              [
+                "pass"
+              ],
+              [
+                "Solana pools indexed by GeckoTerminal: ",
+                {
+                  "fact": "f20"
+                },
+                ". The floor is ",
+                {
+                  "fact": "f78"
+                },
+                "; fewer pools means one venue can dominate price discovery."
+              ]
+            ],
+            [
+              [
+                "Price agreement"
+              ],
+              [
+                "warn"
+              ],
+              [
+                "pass"
+              ],
+              [
+                "The deepest DEX price is ",
+                {
+                  "fact": "f14"
+                },
+                " against Coingecko's ",
+                {
+                  "fact": "f2"
+                },
+                ", a gap of ",
+                {
+                  "fact": "f70"
+                },
+                ". The warning level is ",
+                {
+                  "fact": "f74"
+                },
+                " and the fail level is ",
+                {
+                  "fact": "f75"
+                },
+                "."
+              ]
+            ],
+            [
+              [
+                "Trading turnover"
+              ],
+              [
+                "warn"
+              ],
+              [
+                "pass"
+              ],
+              [
+                "Day volume is ",
+                {
+                  "fact": "f7"
+                },
+                ", which is ",
+                {
+                  "fact": "f71"
+                },
+                " of market cap. Below ",
+                {
+                  "fact": "f76"
+                },
+                " a position is hard to exit without moving the price."
+              ]
+            ],
+            [
+              [
+                "Ticker collisions"
+              ],
+              [
+                "info"
+              ],
+              [
+                "warn"
+              ],
+              [
+                "Coins sharing the ",
+                {
+                  "fact": "f57"
+                },
+                " ticker in Coingecko: ",
+                {
+                  "fact": "f54"
+                },
+                " — ",
+                {
+                  "fact": "f55"
+                },
+                ". Always match the mint address, not the ticker."
+              ]
+            ],
+            [
+              [
+                "Price freshness"
+              ],
+              [
+                "warn"
+              ],
+              [
+                "pass"
+              ],
+              [
+                "Coingecko last updated this market at ",
+                {
+                  "fact": "f11"
+                },
+                ". A price older than ",
+                {
+                  "fact": "f77"
+                },
+                " is treated as stale."
+              ]
+            ],
+            [
+              [
+                "Holder concentration"
+              ],
+              [
+                "warn"
+              ],
+              [
+                "pass"
+              ],
+              [
+                "The ten largest holders control ",
+                {
+                  "fact": "f25"
+                },
+                " of supply, across ",
+                {
+                  "fact": "f24"
+                },
+                " holders indexed by GeckoTerminal (pool vaults included, so a deep pool raises this). Warning level is ",
+                {
+                  "fact": "f79"
+                },
+                ".",
+                " Holder data as of ",
+                {
+                  "fact": "f26"
+                },
+                "."
+              ]
+            ],
+            [
+              [
+                "Authority cross-check"
+              ],
+              [
+                "warn"
+              ],
+              [
+                "pass"
+              ],
+              [
+                "GeckoTerminal and the mint account agree: mint authority ",
+                {
+                  "fact": "f28"
+                },
+                ", freeze authority ",
+                {
+                  "fact": "f29"
+                },
+                "."
+              ]
+            ],
+            [
+              [
+                "Honeypot check"
+              ],
+              [
+                "high"
+              ],
+              [
+                "not verified"
+              ],
+              [
+                "GeckoTerminal has not classified this token for honeypot behaviour (",
+                {
+                  "fact": "f30"
+                },
+                "), so this is not verified."
+              ]
+            ],
+            [
+              [
+                "Developer holdings"
+              ],
+              [
+                "warn"
+              ],
+              [
+                "not verified"
+              ],
+              [
+                "GeckoTerminal returned no developer-holding figure for this token in this run."
+              ]
+            ],
+            [
+              [
+                "Drawdown from all-time high"
+              ],
+              [
+                "info"
+              ],
+              [
+                "pass"
+              ],
+              [
+                "The price is ",
+                {
+                  "fact": "f10"
+                },
+                " from its all-time high. This is context for volatility, not a risk flag on its own."
+              ]
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "segs": [
+            "Weight is how much a result moves the safety score: a failed high-weight check costs far more than a failed advisory one, and informational warnings cost nothing. The exact penalty for this run is in the formula attached to the safety score."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "provenance",
+      "title": "Provenance",
+      "nodes": [
+        {
+          "t": "p",
+          "segs": [
+            "This run made ",
+            {
+              "fact": "f94"
+            },
+            " HTTP requests to Coingecko, GeckoTerminal and a public Solana RPC. Every figure above carries a citation number that points at the exact response behind it, and ",
+            {
+              "fact": "f95"
+            },
+            " figures are untraced. The audit page lists each request with its URL, fetch time and response hash, so a third party can check this memo without trusting it."
+          ]
+        },
+        {
+          "t": "attribution"
+        }
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "id": "req_0001",
+      "provider": "coingecko",
+      "method": "GET",
+      "url": "https://api.coingecko.com/api/v3/search?query=USDC",
+      "status": 200,
+      "ok": true,
+      "fetchedAt": "2026-12-03T06:02:59.189Z",
+      "durationMs": 114,
+      "sha256": "232f0fef6147e7d08a3d32755fc1a1d84d666cfb6b30c10ee9bf2275743950d3",
+      "bytes": 8266,
+      "attempts": 1,
+      "fromCache": false
+    },
+    {
+      "id": "req_0002",
+      "provider": "coingecko",
+      "method": "GET",
+      "url": "https://api.coingecko.com/api/v3/coins/usd-coin?localization=false&tickers=false&community_data=false&developer_data=false&sparkline=false",
+      "status": 200,
+      "ok": true,
+      "fetchedAt": "2026-12-03T06:03:03.146Z",
+      "durationMs": 68,
+      "sha256": "5262f2932be20f7b82c36848649c224358126d2ce6cb6b43321714aed5b46408",
+      "bytes": 39019,
+      "attempts": 1,
+      "fromCache": false
+    },
+    {
+      "id": "req_0003",
+      "provider": "geckoterminal",
+      "method": "GET",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "status": 200,
+      "ok": true,
+      "fetchedAt": "2026-12-03T06:03:03.252Z",
+      "durationMs": 103,
+      "sha256": "38998c04e370adb8e94793c82c2e049ac6e5cab603fd8e62b9bf0ac0280c19e1",
+      "bytes": 942,
+      "attempts": 1,
+      "fromCache": false
+    },
+    {
+      "id": "req_0004",
+      "provider": "geckoterminal",
+      "method": "GET",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/pools?page=1",
+      "status": 200,
+      "ok": true,
+      "fetchedAt": "2026-12-03T06:03:05.426Z",
+      "durationMs": 74,
+      "sha256": "6bfe5ca35c2ec034a7103130de07e7d288bc68a59a14f5aede4619e41f8061a3",
+      "bytes": 32132,
+      "attempts": 1,
+      "fromCache": false
+    },
+    {
+      "id": "req_0005",
+      "provider": "geckoterminal",
+      "method": "GET",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/info",
+      "status": 200,
+      "ok": true,
+      "fetchedAt": "2026-12-03T06:03:07.646Z",
+      "durationMs": 94,
+      "sha256": "aa12ea5392437a03ae3d7e150aedf6d71c891ec7e6d919a7a23038b2712b0e30",
+      "bytes": 1738,
+      "attempts": 1,
+      "fromCache": false
+    },
+    {
+      "id": "req_0006",
+      "provider": "solana-rpc",
+      "method": "POST",
+      "url": "https://solana-rpc.publicnode.com",
+      "status": 200,
+      "ok": true,
+      "fetchedAt": "2026-12-03T06:03:07.756Z",
+      "durationMs": 109,
+      "sha256": "f4083a170efba40ffa676bb8cf0c33ae8877ad9475442fdecbe84095c8f11436",
+      "bytes": 503,
+      "attempts": 1,
+      "fromCache": false
+    },
+    {
+      "id": "req_0007",
+      "provider": "coingecko",
+      "method": "GET",
+      "url": "https://api.coingecko.com/api/v3/coins/categories/list",
+      "status": 200,
+      "ok": true,
+      "fetchedAt": "2026-12-03T06:02:46.408Z",
+      "durationMs": 0,
+      "sha256": "d1594a48f5656db33531e163e2f30fef829d482e556f2bc2f0a3f2d72196b413",
+      "bytes": 54255,
+      "attempts": 1,
+      "fromCache": true
+    },
+    {
+      "id": "req_0008",
+      "provider": "coingecko",
+      "method": "GET",
+      "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=stablecoins&order=market_cap_desc&per_page=100&page=1",
+      "status": 200,
+      "ok": true,
+      "fetchedAt": "2026-12-03T06:03:07.847Z",
+      "durationMs": 87,
+      "sha256": "5e7ba5987155c865d47379e1821bf142c403f5353ddeac58ced33f3b7b57669c",
+      "bytes": 78962,
+      "attempts": 1,
+      "fromCache": false
+    }
+  ],
+  "unverified": [],
+  "factsHash": "1766c9feba587f34df3957546ea046a88ccd08e0f45373201c2039809195b718",
+  "grounding": {
+    "figures": 109,
+    "traced": 109,
+    "untraced": 0,
+    "ok": true
+  },
+  "narrative": {
+    "used": false,
+    "model": null,
+    "rejected": false,
+    "reason": null
+  },
+  "sources": [
+    {
+      "provider": "coingecko",
+      "status": "ok",
+      "note": "4 request(s) succeeded"
+    },
+    {
+      "provider": "geckoterminal",
+      "status": "ok",
+      "note": "3 request(s) succeeded"
+    },
+    {
+      "provider": "solana-rpc",
+      "status": "ok",
+      "note": "1 request(s) succeeded"
+    }
+  ],
+  "mode": "live"
+}
